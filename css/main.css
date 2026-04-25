@@ -1,0 +1,83 @@
+.body-b
+{ 
+    background-image: url(../image4.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+.form-class
+{
+ align-items: center;
+ background-color: azure;
+ border-radius: 20px;
+ border-color: aquamarine;
+ padding-left: 20px;
+ padding-right: 20px;
+ padding-bottom: 20px;
+ padding-top: 20px;
+ margin: 30px 560px 30px 560px;
+ 
+}
+.body1
+{
+   background-image: url(../page5.avif);
+   background-attachment: fixed;
+   background-position: center;
+   background-size: cover;
+   padding: 30px 50px;
+   text-align: center;
+   
+}
+h4
+{color: white;
+
+    
+}
+#topic1
+{
+    padding: 20px 30px;
+    margin: 50px 50px;
+    background-color: rgb(152, 193, 217);
+    border-radius: 40px;
+    border-color:  rgb(125, 133, 151);
+    transition: 0.3s;
+    
+
+}
+#topic1:hover {transform: translateY(-20px);
+ box-shadow: 20px 20px 30px rgb(0, 18, 51);
+    
+
+
+}
+#topic2
+{
+   padding: 20px 30px;
+    margin: 50px 50px;
+    background-color: rgb(4, 102, 200);
+    border-radius: 40px;
+    transition: 0.3s;
+}
+#topic2:hover
+{
+    transform: translateY(-20px);
+    box-shadow: 20px 20px 30px rgb(0, 18, 51);
+}
+#topic3
+{
+     padding: 20px 30px;
+    margin: 50px 50px;
+    background-color:rgb(2, 62, 125) ;
+    border-radius: 40px;
+    transition: 0.3s;
+    
+}
+#topic3:hover
+{
+  transform: translateY(-20px);
+    box-shadow: 20px 20px 30px rgb(0, 18, 51);   
+}
+.body3
+{
+    background-color: rgb(244, 244, 249);
+}
